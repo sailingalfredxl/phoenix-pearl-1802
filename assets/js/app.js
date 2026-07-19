@@ -16,7 +16,7 @@ const CAR_COUNT = 8;
 
 const I18N = {
 zh: {
-  "brand.sub": "绿地凤栖澜玥 · 楼王 1802",
+  "brand.sub": "绿地凤栖澜玥 · 楼王臻品",
   "nav.location": "区位", "nav.rooms": "空间", "nav.amenities": "配置",
   "nav.terms": "租约", "nav.car": "蔚来ES6", "nav.contact": "联系我们", "nav.cta": "预约看房",
   "hero.kicker": "青岛 · 西海岸新区 · 金沙滩",
@@ -37,7 +37,7 @@ zh: {
   "loc.l2t": "畅达老城", "loc.l2d": "经胶州湾海底隧道，仅需 15 分钟即可直达青岛老城区。",
   "loc.l3t": "地铁出行", "loc.l3d": "步行即可抵达地铁 1 号线薛家岛站。",
   "loc.addrLabel": "房源地址",
-  "loc.addr": "山东省青岛市西海岸新区珠江路196号绿地凤栖澜玥6栋2单元1802室",
+  "loc.addr": "山东省青岛市西海岸新区珠江路196号绿地凤栖澜玥",
   "rooms.kicker": "实景拍摄 · 所见即所得", "rooms.title": "空间巡礼",
   "rooms.lead": "全屋定制家具与精致水晶吊灯，高端家电一应俱全，拎包即住。",
   "room.living": "客厅与餐厅", "room.kitchen": "厨房", "room.master": "主卧套房",
@@ -99,12 +99,12 @@ zh: {
   "form.sending": "提交中…", "form.ok": "提交成功！我们将在 24 小时内与您联系。",
   "form.err": "提交失败，已为您打开邮件客户端，请直接发送邮件联系我们。",
   "form.invalid": "请填写称呼与联系方式。",
-  "footer.addr": "山东省青岛市西海岸新区珠江路196号绿地凤栖澜玥6栋2单元1802室",
+  "footer.addr": "山东省青岛市西海岸新区珠江路196号绿地凤栖澜玥",
   "lb.close": "关闭",
 },
 
 en: {
-  "brand.sub": "Greenland Phoenix Pearl · Unit 1802",
+  "brand.sub": "Greenland Phoenix Pearl · Signature Residence",
   "nav.location": "Location", "nav.rooms": "Rooms", "nav.amenities": "Amenities",
   "nav.terms": "Terms", "nav.car": "NIO ES6", "nav.contact": "Contact", "nav.cta": "Book a Tour",
   "hero.kicker": "Qingdao · West Coast New Area · Golden Beach",
@@ -125,7 +125,7 @@ en: {
   "loc.l2t": "Fast to Old Town", "loc.l2d": "A short 15-minute drive to Qingdao Old Town Centre via the Jiaozhou Bay Undersea Tunnel.",
   "loc.l3t": "Metro Access", "loc.l3d": "Within walking distance to Xuejiadao Station on Metro Line 1.",
   "loc.addrLabel": "Property Address",
-  "loc.addr": "Room 1802, Building 6, Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
+  "loc.addr": "Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
   "rooms.kicker": "Real Photos · What You See Is What You Get", "rooms.title": "A Tour of the Spaces",
   "rooms.lead": "Custom cabinetry, crystal chandeliers, and premium appliances throughout — designed for an upscale, move-in-ready lifestyle.",
   "room.living": "Living & Dining", "room.kitchen": "Chef’s Kitchen", "room.master": "Master Suite",
@@ -187,12 +187,12 @@ en: {
   "form.sending": "Sending…", "form.ok": "Submitted successfully! We will contact you within 24 hours.",
   "form.err": "Submission failed — your mail client has been opened as a fallback. Please email us directly.",
   "form.invalid": "Please fill in your name and contact details.",
-  "footer.addr": "Room 1802, Building 6, Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
+  "footer.addr": "Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
   "lb.close": "Close",
 },
 
 es: {
-  "brand.sub": "Greenland Phoenix Pearl · Unidad 1802",
+  "brand.sub": "Greenland Phoenix Pearl · Residencia Exclusiva",
   "nav.location": "Ubicación", "nav.rooms": "Espacios", "nav.amenities": "Equipamiento",
   "nav.terms": "Contrato", "nav.car": "NIO ES6", "nav.contact": "Contacto", "nav.cta": "Reservar visita",
   "hero.kicker": "Qingdao · Nueva Zona de la Costa Oeste · Golden Beach",
@@ -213,7 +213,7 @@ es: {
   "loc.l2t": "Centro histórico cercano", "loc.l2d": "A solo 15 minutos en coche del casco antiguo de Qingdao por el túnel submarino de la bahía de Jiaozhou.",
   "loc.l3t": "Metro a pie", "loc.l3d": "A poca distancia a pie de la estación Xuejiadao de la Línea 1 del metro.",
   "loc.addrLabel": "Dirección",
-  "loc.addr": "Habitación 1802, Edificio 6, Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
+  "loc.addr": "Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
   "rooms.kicker": "Fotos reales · Lo que ves es lo que hay", "rooms.title": "Un recorrido por los espacios",
   "rooms.lead": "Armarios a medida, lámparas de araña de cristal y electrodomésticos premium en toda la casa: un estilo de vida listo para entrar a vivir.",
   "room.living": "Salón y comedor", "room.kitchen": "Cocina del chef", "room.master": "Suite principal",
@@ -275,7 +275,7 @@ es: {
   "form.sending": "Enviando…", "form.ok": "¡Enviado con éxito! Le contactaremos en un plazo de 24 horas.",
   "form.err": "Error al enviar: se ha abierto su cliente de correo como alternativa. Escríbanos directamente.",
   "form.invalid": "Por favor, indique su nombre y sus datos de contacto.",
-  "footer.addr": "Habitación 1802, Edificio 6, Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
+  "footer.addr": "Greenland Phoenix Pearl, 196 Zhujiang Road, West Coast New Area, Qingdao, China",
   "lb.close": "Cerrar",
 }
 };
@@ -424,7 +424,7 @@ form.addEventListener("submit", async (e) => {
       method: "POST",
       headers: { "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify({
-        _subject: "【留资】凤栖澜玥1802 租赁咨询 / New Rental Enquiry",
+        _subject: "【留资】凤栖澜玥 租赁咨询 / New Rental Enquiry",
         _template: "table",
         _captcha: "false",
         姓名_Name: data.name,
@@ -442,7 +442,7 @@ form.addEventListener("submit", async (e) => {
     status.textContent = t("form.err");
     status.classList.add("err");
     const body = encodeURIComponent(`Name: ${data.name}\nContact: ${data.contact}\nMove-in: ${data.movein || "—"}\nMessage: ${data.message || "—"}`);
-    window.location.href = `mailto:lixu.alfred@gmail.com?subject=${encodeURIComponent("Rental Enquiry · Phoenix Pearl 1802")}&body=${body}`;
+    window.location.href = `mailto:lixu.alfred@gmail.com?subject=${encodeURIComponent("Rental Enquiry · Phoenix Pearl")}&body=${body}`;
   } finally {
     submitBtn.disabled = false;
   }
